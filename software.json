@@ -131,9 +131,9 @@
       "effective_disguise_mode": "none",
       "check_interval_hours": 0,
       "include_prerelease": false,
-      "last_sync_version": "v19.6.1",
-      "last_sync_time": "2026-10-29 15:43:46",
-      "status": "success (最新)"
+      "last_sync_version": "v19.7.0",
+      "last_sync_time": "2026-11-29 21:43:09",
+      "status": "success"
     },
     {
       "name": "Kazumi",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-11-29 21:41:08"
+  "last_run_time": "2026-11-29 21:43:09"
 }

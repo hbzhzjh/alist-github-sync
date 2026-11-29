@@ -45,8 +45,8 @@
     }
   },
   "PixivBatchDownloader": {
-    "version": "v19.6.1",
-    "last_sync": "2026-10-29 15:43:46",
+    "version": "v19.7.0",
+    "last_sync": "2026-11-29 21:43:09",
     "drives": {
       "宅仓库": true,
       "夸克": true,
