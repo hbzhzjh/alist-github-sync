@@ -207,8 +207,8 @@
     }
   },
   "BilibiliSponsorBlock": {
-    "version": "0.17.1",
-    "last_sync": "2026-10-25 15:38:02",
+    "version": "0.18.0",
+    "last_sync": "2026-11-29 20:17:51",
     "drives": {
       "宅仓库": true,
       "夸克": true,

@@ -278,9 +278,9 @@
       "effective_disguise_mode": "none",
       "check_interval_hours": 0,
       "include_prerelease": false,
-      "last_sync_version": "0.17.1",
-      "last_sync_time": "2026-10-25 15:38:02",
-      "status": "success (最新)"
+      "last_sync_version": "0.18.0",
+      "last_sync_time": "2026-11-29 20:17:51",
+      "status": "success"
     },
     {
       "name": "mpv.net-DW",
@@ -364,7 +364,7 @@
       "include_prerelease": false,
       "last_sync_version": "v3.2.1",
       "last_sync_time": "2026-11-25 21:53:19",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "Zangetsu",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-11-29 20:10:26"
+  "last_run_time": "2026-11-29 20:17:51"
 }
