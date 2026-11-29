@@ -152,9 +152,9 @@
       "effective_disguise_mode": "none",
       "check_interval_hours": 0,
       "include_prerelease": false,
-      "last_sync_version": "2.4.4",
-      "last_sync_time": "2026-11-12 17:22:22",
-      "status": "success (最新)"
+      "last_sync_version": "2.4.7",
+      "last_sync_time": "2026-11-29 21:41:08",
+      "status": "success"
     },
     {
       "name": "Motrix",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-11-29 20:54:59"
+  "last_run_time": "2026-11-29 21:41:08"
 }
