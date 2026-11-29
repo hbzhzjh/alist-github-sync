@@ -404,9 +404,9 @@
       "effective_disguise_mode": "none",
       "check_interval_hours": 0,
       "include_prerelease": false,
-      "last_sync_version": "0.90.3",
-      "last_sync_time": "2026-11-21 19:04:15",
-      "status": "warning: 资产列表为空"
+      "last_sync_version": "0.102.2",
+      "last_sync_time": "2026-11-29 20:10:26",
+      "status": "success"
     },
     {
       "name": "KikoPlay",
@@ -469,7 +469,7 @@
       "include_prerelease": false,
       "last_sync_version": "v1.1.0",
       "last_sync_time": "2026-11-26 19:24:31",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "DeskBox",
@@ -574,7 +574,7 @@
       "include_prerelease": false,
       "last_sync_version": "8.42.3",
       "last_sync_time": "2026-11-27 18:34:21",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "EasyBangumi",
@@ -763,7 +763,7 @@
       "include_prerelease": false,
       "last_sync_version": "v0.3.1",
       "last_sync_time": "2026-11-28 16:37:13",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "Ghost-Downloader-3",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-11-29 19:43:44"
+  "last_run_time": "2026-11-29 20:10:26"
 }
