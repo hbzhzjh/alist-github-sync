@@ -614,9 +614,9 @@
       "effective_disguise_mode": "none",
       "check_interval_hours": 0,
       "include_prerelease": false,
-      "last_sync_version": "3.5.0",
-      "last_sync_time": "2026-11-21 15:05:51",
-      "status": "success (最新)"
+      "last_sync_version": "3.5.1",
+      "last_sync_time": "2026-11-30 21:07:27",
+      "status": "success"
     },
     {
       "name": "animeko",
@@ -784,7 +784,7 @@
       "include_prerelease": false,
       "last_sync_version": "v4.6.2",
       "last_sync_time": "2026-11-29 19:43:44",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "maidong-ktv",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-11-30 21:03:30"
+  "last_run_time": "2026-11-30 21:07:27"
 }
