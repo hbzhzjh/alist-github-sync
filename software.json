@@ -845,9 +845,9 @@
       "effective_disguise_mode": "none",
       "check_interval_hours": 0,
       "include_prerelease": false,
-      "last_sync_version": "v1.4.1",
-      "last_sync_time": "2026-11-27 18:12:15",
-      "status": "success (最新)"
+      "last_sync_version": "v1.6.0",
+      "last_sync_time": "2026-11-30 21:03:30",
+      "status": "success"
     },
     {
       "name": "YunX",
@@ -910,7 +910,7 @@
       "include_prerelease": false,
       "last_sync_version": "v2.7.1",
       "last_sync_time": "2026-11-29 18:12:10",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "gezi-quark-downloader",
@@ -952,7 +952,7 @@
       "include_prerelease": false,
       "last_sync_version": "v0.6.72",
       "last_sync_time": "2026-11-29 16:49:35",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "so-novel",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-11-29 21:43:09"
+  "last_run_time": "2026-11-30 21:03:30"
 }
