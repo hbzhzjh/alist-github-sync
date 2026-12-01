@@ -110,9 +110,9 @@
       "effective_disguise_mode": "none",
       "check_interval_hours": 0,
       "include_prerelease": false,
-      "last_sync_version": "1.5.27",
-      "last_sync_time": "2026-10-10 17:20:28",
-      "status": "success (最新)"
+      "last_sync_version": "1.5.28",
+      "last_sync_time": "2026-12-01 02:28:22",
+      "status": "success"
     },
     {
       "name": "PixivBatchDownloader",
@@ -133,7 +133,7 @@
       "include_prerelease": false,
       "last_sync_version": "v19.7.0",
       "last_sync_time": "2026-11-29 21:43:09",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "Kazumi",
@@ -154,7 +154,7 @@
       "include_prerelease": false,
       "last_sync_version": "2.4.7",
       "last_sync_time": "2026-11-29 21:41:08",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "Motrix",
@@ -196,7 +196,7 @@
       "include_prerelease": false,
       "last_sync_version": "v0.9.97",
       "last_sync_time": "2026-11-29 20:54:59",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "Ventoy",
@@ -280,7 +280,7 @@
       "include_prerelease": false,
       "last_sync_version": "0.18.0",
       "last_sync_time": "2026-11-29 20:17:51",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "mpv.net-DW",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-12-01 00:26:36"
+  "last_run_time": "2026-12-01 02:28:22"
 }
