@@ -572,9 +572,9 @@
       "effective_disguise_mode": "none",
       "check_interval_hours": 0,
       "include_prerelease": false,
-      "last_sync_version": "8.42.3",
-      "last_sync_time": "2026-11-27 18:34:21",
-      "status": "success (最新)"
+      "last_sync_version": "8.42.4",
+      "last_sync_time": "2026-12-03 11:02:17",
+      "status": "success"
     },
     {
       "name": "EasyBangumi",
@@ -616,7 +616,7 @@
       "include_prerelease": false,
       "last_sync_version": "3.5.1",
       "last_sync_time": "2026-11-30 21:07:27",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "animeko",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-12-03 10:38:04"
+  "last_run_time": "2026-12-03 11:02:17"
 }
