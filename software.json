@@ -49,7 +49,7 @@
       "include_prerelease": false,
       "last_sync_version": "v4.9.11",
       "last_sync_time": "2026-12-01 02:37:32",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "pixiv-viewer-app",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-12-05 18:47:07"
+  "last_run_time": "2026-12-05 18:47:09"
 }
