@@ -110,8 +110,8 @@
       "effective_disguise_mode": "none",
       "check_interval_hours": 0,
       "include_prerelease": false,
-      "last_sync_version": "1.5.28",
-      "last_sync_time": "2026-12-01 02:28:22",
+      "last_sync_version": "1.5.29",
+      "last_sync_time": "2026-12-05 18:47:07",
       "status": "success"
     },
     {
@@ -196,7 +196,7 @@
       "include_prerelease": false,
       "last_sync_version": "v0.9.97",
       "last_sync_time": "2026-11-29 20:54:59",
-      "status": "success (最新)"
+      "status": "error: 未能获取 Release"
     },
     {
       "name": "Ventoy",
@@ -217,7 +217,7 @@
       "include_prerelease": false,
       "last_sync_version": "v1.1.19",
       "last_sync_time": "2026-12-04 19:32:58",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "bilimiao2",
@@ -280,7 +280,7 @@
       "include_prerelease": false,
       "last_sync_version": "0.18.0",
       "last_sync_time": "2026-11-29 20:17:51",
-      "status": "success (最新)"
+      "status": "error: 未能获取 Release"
     },
     {
       "name": "mpv.net-DW",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-12-05 16:47:53"
+  "last_run_time": "2026-12-05 18:47:07"
 }
