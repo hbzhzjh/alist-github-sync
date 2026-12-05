@@ -153,12 +153,12 @@
     }
   },
   "koharu": {
-    "version": "0.106.0",
-    "last_sync": "2026-12-03 14:40:54",
+    "version": "0.116.2",
+    "last_sync": "2026-12-05 16:47:53",
     "drives": {
       "宅仓库": true,
       "夸克": true,
-      "移动": false
+      "移动": true
     }
   },
   "Zangetsu": {
