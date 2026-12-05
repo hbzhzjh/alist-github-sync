@@ -509,9 +509,9 @@
       "effective_disguise_mode": "none",
       "check_interval_hours": 0,
       "include_prerelease": false,
-      "last_sync_version": "v3.5.3",
-      "last_sync_time": "2026-09-27 00:30:23",
-      "status": "success (最新)"
+      "last_sync_version": "v4.0.1",
+      "last_sync_time": "2026-12-05 16:47:27",
+      "status": "success"
     },
     {
       "name": "cojibrowser",
@@ -679,7 +679,7 @@
       "include_prerelease": false,
       "last_sync_version": "v2.8.0",
       "last_sync_time": "2026-12-04 18:59:38",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "DLSS-NR-on-AMD",
@@ -763,7 +763,7 @@
       "include_prerelease": false,
       "last_sync_version": "v0.3.6",
       "last_sync_time": "2026-12-04 17:49:44",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "Ghost-Downloader-3",
@@ -784,7 +784,7 @@
       "include_prerelease": false,
       "last_sync_version": "v4.6.4",
       "last_sync_time": "2026-12-04 17:48:15",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "maidong-ktv",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-12-04 19:32:58"
+  "last_run_time": "2026-12-05 16:47:27"
 }
