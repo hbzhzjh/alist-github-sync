@@ -112,7 +112,7 @@
       "include_prerelease": false,
       "last_sync_version": "1.5.29",
       "last_sync_time": "2026-12-05 18:47:07",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "PixivBatchDownloader",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-12-06 20:43:58"
+  "last_run_time": "2026-12-06 20:44:02"
 }
