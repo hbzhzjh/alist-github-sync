@@ -677,8 +677,8 @@
       "effective_disguise_mode": "none",
       "check_interval_hours": 0,
       "include_prerelease": false,
-      "last_sync_version": "v2.8.2",
-      "last_sync_time": "2026-12-06 20:01:03",
+      "last_sync_version": "v2.8.3",
+      "last_sync_time": "2026-12-07 22:46:21",
       "status": "success"
     },
     {
@@ -763,7 +763,7 @@
       "include_prerelease": false,
       "last_sync_version": "v0.3.7",
       "last_sync_time": "2026-12-06 18:34:14",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "Ghost-Downloader-3",
@@ -784,7 +784,7 @@
       "include_prerelease": false,
       "last_sync_version": "v4.6.5",
       "last_sync_time": "2026-12-06 18:32:45",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "maidong-ktv",
@@ -847,7 +847,7 @@
       "include_prerelease": false,
       "last_sync_version": "v1.7.0",
       "last_sync_time": "2026-12-06 17:15:16",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "YunX",
@@ -931,7 +931,7 @@
       "include_prerelease": false,
       "last_sync_version": "v2.4.5",
       "last_sync_time": "2026-12-06 16:55:49",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "xiaotang-daozai",
@@ -952,7 +952,7 @@
       "include_prerelease": false,
       "last_sync_version": "v0.6.75",
       "last_sync_time": "2026-12-06 16:55:05",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "so-novel",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-12-06 20:44:02"
+  "last_run_time": "2026-12-07 22:46:21"
 }
