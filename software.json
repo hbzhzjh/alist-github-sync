@@ -49,7 +49,7 @@
       "include_prerelease": false,
       "last_sync_version": "v4.9.13",
       "last_sync_time": "2026-12-08 00:08:44",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "pixiv-viewer-app",
@@ -154,7 +154,7 @@
       "include_prerelease": false,
       "last_sync_version": "2.4.9",
       "last_sync_time": "2026-12-07 23:57:42",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "Motrix",
@@ -259,7 +259,7 @@
       "include_prerelease": false,
       "last_sync_version": "v1.8.7",
       "last_sync_time": "2026-12-07 22:59:10",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "BilibiliSponsorBlock",
@@ -511,7 +511,7 @@
       "include_prerelease": false,
       "last_sync_version": "v4.0.3",
       "last_sync_time": "2026-12-07 22:57:17",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "cojibrowser",
@@ -553,7 +553,7 @@
       "include_prerelease": false,
       "last_sync_version": "v2.0.4",
       "last_sync_time": "2026-12-07 22:56:36",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "Bangumi (czy0729)",
@@ -679,7 +679,7 @@
       "include_prerelease": false,
       "last_sync_version": "v2.8.3",
       "last_sync_time": "2026-12-07 22:46:21",
-      "status": "success"
+      "status": "success (最新)"
     },
     {
       "name": "DLSS-NR-on-AMD",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-12-08 21:15:35"
+  "last_run_time": "2026-12-08 21:15:50"
 }
