@@ -782,9 +782,9 @@
       "effective_disguise_mode": "none",
       "check_interval_hours": 0,
       "include_prerelease": false,
-      "last_sync_version": "v4.6.5",
-      "last_sync_time": "2026-12-06 18:32:45",
-      "status": "success (最新)"
+      "last_sync_version": "v4.6.6",
+      "last_sync_time": "2026-12-08 21:15:35",
+      "status": "success"
     },
     {
       "name": "maidong-ktv",
@@ -1020,5 +1020,5 @@
       "status": "success (最新)"
     }
   ],
-  "last_run_time": "2026-12-08 00:08:47"
+  "last_run_time": "2026-12-08 21:15:35"
 }
