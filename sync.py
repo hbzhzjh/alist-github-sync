@@ -1093,5 +1093,42 @@ def main():
     print("\n所有同步任务已处理完成！")
 
 
+def safe_merge_json_files(local_sw_path: str, local_st_path: str = ""):
+    """并发推送冲突时的 JSON 结构级安全合并：保留远端最新 shares/新增软件，合并本地同步状态"""
+    with open(SOFTWARE_JSON_PATH, "r", encoding="utf-8") as f:
+        remote_data = json.load(f)
+    with open(local_sw_path, "r", encoding="utf-8") as f:
+        local_data = json.load(f)
+
+    r_list = remote_data if isinstance(remote_data, list) else remote_data.get("softwares", [])
+    l_list = local_data if isinstance(local_data, list) else local_data.get("softwares", [])
+    l_map = {it.get("name"): it for it in l_list if isinstance(it, dict) and it.get("name")}
+
+    for it in r_list:
+        nm = it.get("name")
+        if nm in l_map:
+            for k in ("last_sync_version", "last_sync_time", "status"):
+                if l_map[nm].get(k):
+                    it[k] = l_map[nm][k]
+
+    if not isinstance(remote_data, list):
+        remote_data["softwares"] = r_list
+        if isinstance(local_data, dict) and local_data.get("last_run_time"):
+            remote_data["last_run_time"] = local_data["last_run_time"]
+
+    with open(SOFTWARE_JSON_PATH, "w", encoding="utf-8") as f:
+        json.dump(remote_data, f, ensure_ascii=False, indent=4)
+
+    if local_st_path and os.path.exists(local_st_path):
+        with open(local_st_path, "r", encoding="utf-8") as f:
+            st = json.load(f)
+        with open("sync_status.json", "w", encoding="utf-8") as f:
+            json.dump(st, f, ensure_ascii=False, indent=4)
+    print("[安全合并] 已完成 software.json 与 sync_status.json 的结构级无损合并！", flush=True)
+
+
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) >= 3 and sys.argv[1] == "--merge-json":
+        safe_merge_json_files(sys.argv[2], sys.argv[3] if len(sys.argv) >= 4 else "")
+    else:
+        main()
