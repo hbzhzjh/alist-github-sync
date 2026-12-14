@@ -56,33 +56,7 @@ jobs:
               if ! git rebase origin/main; then
                 git rebase --abort || true
                 git reset --hard origin/main
-                python - << 'PYEOF'
-import json, os
-with open('software.json', 'r', encoding='utf-8') as f:
-    remote_data = json.load(f)
-with open('/tmp/local_software.json', 'r', encoding='utf-8') as f:
-    local_data = json.load(f)
-r_list = remote_data if isinstance(remote_data, list) else remote_data.get('softwares', [])
-l_list = local_data if isinstance(local_data, list) else local_data.get('softwares', [])
-l_map = {it.get('name'): it for it in l_list if isinstance(it, dict) and it.get('name')}
-for it in r_list:
-    nm = it.get('name')
-    if nm in l_map:
-        for k in ('last_sync_version', 'last_sync_time', 'status'):
-            if l_map[nm].get(k):
-                it[k] = l_map[nm][k]
-if not isinstance(remote_data, list):
-    remote_data['softwares'] = r_list
-    if isinstance(local_data, dict) and local_data.get('last_run_time'):
-        remote_data['last_run_time'] = local_data['last_run_time']
-with open('software.json', 'w', encoding='utf-8') as f:
-    json.dump(remote_data, f, ensure_ascii=False, indent=4)
-if os.path.exists('/tmp/local_sync_status.json'):
-    with open('/tmp/local_sync_status.json', 'r', encoding='utf-8') as f:
-        st = json.load(f)
-    with open('sync_status.json', 'w', encoding='utf-8') as f:
-        json.dump(st, f, ensure_ascii=False, indent=4)
-PYEOF
+                python sync.py --merge-json /tmp/local_software.json /tmp/local_sync_status.json
                 python -c "import json; json.load(open('software.json', encoding='utf-8'))" || exit 1
                 git add software.json sync_status.json
                 git commit -m "chore(sync): safely merge software.json updates [skip ci]" || true
