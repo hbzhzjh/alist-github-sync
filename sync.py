@@ -20,7 +20,7 @@ import subprocess
 import requests
 
 # 引擎版本定义 (支持最新添加优先同步、下载前网盘前置预检与单软件即时断点固化)
-ENGINE_VERSION = "2.2.0"
+ENGINE_VERSION = "2.2.1"
 
 # 全局路径与环境变量配置 (提前声明，防止未定义引用)
 SOFTWARE_JSON_PATH = os.environ.get("SOFTWARE_JSON_PATH", "software.json")
@@ -34,18 +34,18 @@ def save_progress_to_disk(softwares, raw_data, is_list_format, status_map):
     try:
         with open(SOFTWARE_JSON_PATH, "w", encoding="utf-8") as f:
             if is_list_format:
-                json.dump(softwares, f, ensure_ascii=False, indent=2)
+                json.dump(softwares, f, ensure_ascii=False, indent=4)
             else:
                 raw_data["softwares"] = softwares
                 raw_data["last_run_time"] = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-                json.dump(raw_data, f, ensure_ascii=False, indent=2)
+                json.dump(raw_data, f, ensure_ascii=False, indent=4)
             f.flush()
     except Exception as e:
         print(f"[写入警告] 即时保存 {SOFTWARE_JSON_PATH} 异常: {e}", flush=True)
 
     try:
         with open("sync_status.json", "w", encoding="utf-8") as sf:
-            json.dump(status_map, sf, ensure_ascii=False, indent=2)
+            json.dump(status_map, sf, ensure_ascii=False, indent=4)
             sf.flush()
     except Exception as e:
         print(f"[写入警告] 即时保存 sync_status.json 异常: {e}", flush=True)
@@ -1008,11 +1008,11 @@ def main():
     try:
         with open(SOFTWARE_JSON_PATH, "w", encoding="utf-8") as f:
             if is_list_format:
-                json.dump(softwares, f, ensure_ascii=False, indent=2)
+                json.dump(softwares, f, ensure_ascii=False, indent=4)
             else:
                 raw_data["softwares"] = softwares
                 raw_data["last_run_time"] = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-                json.dump(raw_data, f, ensure_ascii=False, indent=2)
+                json.dump(raw_data, f, ensure_ascii=False, indent=4)
         print(f"\n[写入] 状态已更新至 {SOFTWARE_JSON_PATH}")
     except Exception as e:
         print(f"[写入错误] 无法保存状态到 {SOFTWARE_JSON_PATH}: {e}")
@@ -1020,7 +1020,7 @@ def main():
     # 将网盘详细状态写入 sync_status.json
     try:
         with open(status_path, "w", encoding="utf-8") as sf:
-            json.dump(status_map, sf, ensure_ascii=False, indent=2)
+            json.dump(status_map, sf, ensure_ascii=False, indent=4)
         print(f"[写入] 详细网盘状态已更新至 {status_path}")
     except Exception as e:
         print(f"[写入错误] 无法保存状态到 {status_path}: {e}")
