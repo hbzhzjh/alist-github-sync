@@ -16,13 +16,13 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
 
@@ -46,11 +46,47 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action Bot"
           if [[ -n $(git status -s software.json sync_status.json) ]]; then
+            python -c "import json; json.load(open('software.json', encoding='utf-8'))" || { echo "[拦截] software.json 语法校验失败，中止推送！"; exit 1; }
+            cp software.json /tmp/local_software.json
+            cp sync_status.json /tmp/local_sync_status.json 2>/dev/null || true
             git add software.json sync_status.json
             git commit -m "chore(sync): update software release and drive status [skip ci]"
             for i in 1 2 3 4 5; do
               git fetch origin main
-              git rebase origin/main || { git rebase --abort; git merge -X ours origin/main --no-edit -m "chore: merge remote changes [skip ci]"; }
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                git reset --hard origin/main
+                python - << 'PYEOF'
+import json, os
+with open('software.json', 'r', encoding='utf-8') as f:
+    remote_data = json.load(f)
+with open('/tmp/local_software.json', 'r', encoding='utf-8') as f:
+    local_data = json.load(f)
+r_list = remote_data if isinstance(remote_data, list) else remote_data.get('softwares', [])
+l_list = local_data if isinstance(local_data, list) else local_data.get('softwares', [])
+l_map = {it.get('name'): it for it in l_list if isinstance(it, dict) and it.get('name')}
+for it in r_list:
+    nm = it.get('name')
+    if nm in l_map:
+        for k in ('last_sync_version', 'last_sync_time', 'status'):
+            if l_map[nm].get(k):
+                it[k] = l_map[nm][k]
+if not isinstance(remote_data, list):
+    remote_data['softwares'] = r_list
+    if isinstance(local_data, dict) and local_data.get('last_run_time'):
+        remote_data['last_run_time'] = local_data['last_run_time']
+with open('software.json', 'w', encoding='utf-8') as f:
+    json.dump(remote_data, f, ensure_ascii=False, indent=4)
+if os.path.exists('/tmp/local_sync_status.json'):
+    with open('/tmp/local_sync_status.json', 'r', encoding='utf-8') as f:
+        st = json.load(f)
+    with open('sync_status.json', 'w', encoding='utf-8') as f:
+        json.dump(st, f, ensure_ascii=False, indent=4)
+PYEOF
+                python -c "import json; json.load(open('software.json', encoding='utf-8'))" || exit 1
+                git add software.json sync_status.json
+                git commit -m "chore(sync): safely merge software.json updates [skip ci]" || true
+              fi
               if git push origin main; then
                 echo "成功推送状态更新至 GitHub 仓库！"
                 break
