@@ -719,9 +719,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v2.9.0",
-            "last_sync_time": "2026-12-03 10:38:04",
-            "status": "success (最新)"
+            "last_sync_version": "v2.10.0",
+            "last_sync_time": "2026-12-15 21:13:02",
+            "status": "success"
         },
         {
             "name": "Game-Cheats-Manager",
@@ -784,7 +784,7 @@
             "include_prerelease": false,
             "last_sync_version": "v4.6.6",
             "last_sync_time": "2026-12-08 21:15:35",
-            "status": "success",
+            "status": "success (最新)",
             "shares": {
                 "宅仓库": {
                     "url": "https://pan.baidu.com/s/1ZyWGq7DiPYj9Cs8w8y1zDQ",
@@ -1087,5 +1087,5 @@
             "status": "success"
         }
     ],
-    "last_run_time": "2026-12-15 20:26:02"
+    "last_run_time": "2026-12-15 21:13:02"
 }
