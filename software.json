@@ -1041,6 +1041,47 @@
                     "updated_at": "2026-11-21 21:58:02"
                 }
             }
+        },
+        {
+            "name": "OpenUU",
+            "repo": "onekb\/OpenUU",
+            "pattern": "OpenUU-*-Android-arm64.apk; OpenUU-*-HarmonyOS-unsigned-arm64.hap; OpenUU-*-iOS-unsigned.ipa; OpenUU-*-Linux-amd64.deb; OpenUU-*-Linux-arm64.deb; OpenUU-*-Linux-arm64.tar.gz; OpenUU-*-Linux-x86_64.tar.gz; OpenUU-*-macOS-arm64.dmg; OpenUU-*-macOS-x86_64.dmg; OpenUU-*-Tailscale-arm64; OpenUU-*-Tailscale-win-x64.exe; OpenUU-*-Tailscale-x86_64; OpenUU-*-Web-Client.zip; OpenUU-*-Windows-x64-Setup.exe; OpenUU-*-Windows-x64.zip",
+            "category": "系统工具",
+            "remote_dir": "\/宅仓库\/apps\/bdpan\/【软件分享】; \/夸克\/软件分享; \/移动\/【软件工具】",
+            "package_mode": "raw",
+            "keep_versions": 3,
+            "sync_channel": "default",
+            "effective_sync_channel": "github",
+            "zip_archive": false,
+            "zip_password": "",
+            "effective_password": "",
+            "disguise_mode": "default",
+            "effective_disguise_mode": "none",
+            "check_interval_hours": 0,
+            "include_prerelease": false,
+            "shares": {
+                "宅仓库": {
+                    "url": "https:\/\/pan.baidu.com\/s\/1xoNpCJOc-4DrvIeZFbvP2g",
+                    "pwd": "zp2e",
+                    "driver": "BaiduNetdisk",
+                    "main_dir": "\/宅仓库\/apps\/bdpan\/【软件分享】\/OpenUU",
+                    "updated_at": "2026-12-16 00:08:31"
+                },
+                "夸克": {
+                    "url": "https:\/\/pan.quark.cn\/s\/a973cc70de2f",
+                    "pwd": "wuyy",
+                    "driver": "Quark",
+                    "main_dir": "\/夸克\/软件分享\/OpenUU",
+                    "updated_at": "2026-12-16 00:08:33"
+                },
+                "移动": {
+                    "url": "https:\/\/yun.139.com\/shareweb\/#\/w\/i\/2zwSjQp6BUdwz",
+                    "pwd": "1mxf",
+                    "driver": "139Yun",
+                    "main_dir": "\/移动\/【软件工具】\/OpenUU",
+                    "updated_at": "2026-12-16 00:08:40"
+                }
+            }
         }
     ]
 }
