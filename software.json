@@ -677,8 +677,8 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v2.8.3",
-            "last_sync_time": "2026-12-07 22:46:21",
+            "last_sync_version": "v2.9.1",
+            "last_sync_time": "2026-12-16 04:27:00",
             "status": "success"
         },
         {
@@ -721,7 +721,7 @@
             "include_prerelease": false,
             "last_sync_version": "v2.10.0",
             "last_sync_time": "2026-12-15 21:13:02",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "Game-Cheats-Manager",
@@ -849,7 +849,7 @@
             "include_prerelease": false,
             "last_sync_version": "v1.2.5",
             "last_sync_time": "2026-12-15 20:26:02",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "dsh-go",
@@ -1087,5 +1087,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-16 03:49:48"
+    "last_run_time": "2026-12-16 04:27:00"
 }
