@@ -26,9 +26,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "0.9.114",
-            "last_sync_time": "2026-11-09 00:54:04",
-            "status": "success (最新)"
+            "last_sync_version": "0.9.115",
+            "last_sync_time": "2026-12-16 22:35:03",
+            "status": "success"
         },
         {
             "name": "Pixiv-Shaft",
@@ -1087,5 +1087,5 @@
             "status": "success"
         }
     ],
-    "last_run_time": "2026-12-16 21:17:03"
+    "last_run_time": "2026-12-16 22:35:03"
 }
