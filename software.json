@@ -152,8 +152,8 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "2.4.9",
-            "last_sync_time": "2026-12-07 23:57:42",
+            "last_sync_version": "2.5.0",
+            "last_sync_time": "2026-12-16 06:56:49",
             "status": "success"
         },
         {
@@ -259,7 +259,7 @@
             "include_prerelease": false,
             "last_sync_version": "v1.8.7",
             "last_sync_time": "2026-12-07 22:59:10",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "BilibiliSponsorBlock",
@@ -1087,5 +1087,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-16 06:05:39"
+    "last_run_time": "2026-12-16 06:56:49"
 }
