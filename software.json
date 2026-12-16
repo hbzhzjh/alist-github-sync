@@ -47,8 +47,8 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v4.9.13",
-            "last_sync_time": "2026-12-08 00:08:44",
+            "last_sync_version": "v4.9.15",
+            "last_sync_time": "2026-12-16 21:17:03",
             "status": "success"
         },
         {
@@ -1087,5 +1087,5 @@
             "status": "success"
         }
     ],
-    "last_run_time": "2026-12-16 21:05:56"
+    "last_run_time": "2026-12-16 21:17:03"
 }
