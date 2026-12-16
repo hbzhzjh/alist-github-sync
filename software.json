@@ -404,9 +404,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "0.117.0",
-            "last_sync_time": "2026-12-06 20:02:10",
-            "status": "success (最新)"
+            "last_sync_version": "0.123.0",
+            "last_sync_time": "2026-12-16 04:27:29",
+            "status": "success"
         },
         {
             "name": "KikoPlay",
@@ -511,7 +511,7 @@
             "include_prerelease": false,
             "last_sync_version": "v4.0.3",
             "last_sync_time": "2026-12-07 22:57:17",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "cojibrowser",
@@ -553,7 +553,7 @@
             "include_prerelease": false,
             "last_sync_version": "v2.0.4",
             "last_sync_time": "2026-12-07 22:56:36",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "Bangumi (czy0729)",
@@ -1087,5 +1087,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-16 04:27:00"
+    "last_run_time": "2026-12-16 04:27:29"
 }
