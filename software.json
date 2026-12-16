@@ -110,9 +110,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "1.5.29",
-            "last_sync_time": "2026-12-05 18:47:07",
-            "status": "success (最新)"
+            "last_sync_version": "1.5.31",
+            "last_sync_time": "2026-12-16 21:05:56",
+            "status": "success"
         },
         {
             "name": "PixivBatchDownloader",
@@ -154,7 +154,7 @@
             "include_prerelease": false,
             "last_sync_version": "2.5.0",
             "last_sync_time": "2026-12-16 06:56:49",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "Motrix",
@@ -385,7 +385,7 @@
             "include_prerelease": false,
             "last_sync_version": "v2.3.8.1",
             "last_sync_time": "2026-12-16 06:05:39",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "koharu",
@@ -406,7 +406,7 @@
             "include_prerelease": false,
             "last_sync_version": "0.123.0",
             "last_sync_time": "2026-12-16 04:27:29",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "KikoPlay",
@@ -679,7 +679,7 @@
             "include_prerelease": false,
             "last_sync_version": "v2.9.1",
             "last_sync_time": "2026-12-16 04:27:00",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "DLSS-NR-on-AMD",
@@ -870,7 +870,7 @@
             "include_prerelease": false,
             "last_sync_version": "v2.0.0",
             "last_sync_time": "2026-12-16 03:49:48",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "YunX",
@@ -1087,5 +1087,5 @@
             "status": "success"
         }
     ],
-    "last_run_time": "2026-12-16 19:36:27"
+    "last_run_time": "2026-12-16 21:05:56"
 }
