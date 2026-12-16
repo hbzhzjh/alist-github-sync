@@ -1082,10 +1082,10 @@
                     "updated_at": "2026-12-16 00:08:40"
                 }
             },
-            "last_sync_version": "v0.12.1",
-            "last_sync_time": "2026-12-15 17:28:08",
-            "status": "success (最新)"
+            "last_sync_version": "v0.12.3",
+            "last_sync_time": "2026-12-16 19:36:27",
+            "status": "success"
         }
     ],
-    "last_run_time": "2026-12-16 06:56:49"
+    "last_run_time": "2026-12-16 19:36:27"
 }
