@@ -351,8 +351,8 @@
         }
     },
     "dsh-go": {
-        "version": "v2.0.0",
-        "last_sync": "2026-12-16 03:49:48",
+        "version": "v2.1.0",
+        "last_sync": "2026-12-17 15:15:17",
         "drives": {
             "宅仓库": true,
             "夸克": true
