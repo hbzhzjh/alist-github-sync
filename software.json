@@ -28,7 +28,7 @@
             "include_prerelease": false,
             "last_sync_version": "0.9.115",
             "last_sync_time": "2026-12-16 22:35:03",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "Pixiv-Shaft",
@@ -49,7 +49,7 @@
             "include_prerelease": false,
             "last_sync_version": "v4.9.15",
             "last_sync_time": "2026-12-16 21:17:03",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "pixiv-viewer-app",
@@ -112,7 +112,7 @@
             "include_prerelease": false,
             "last_sync_version": "1.5.31",
             "last_sync_time": "2026-12-16 21:05:56",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "PixivBatchDownloader",
@@ -1087,5 +1087,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-17 15:36:46"
+    "last_run_time": "2026-12-17 15:36:53"
 }
