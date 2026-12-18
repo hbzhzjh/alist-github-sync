@@ -377,12 +377,12 @@
         }
     },
     "AnimeFlow": {
-        "version": "v2.8.0",
-        "last_sync": "2026-12-15 20:01:12",
+        "version": "v2.8.1",
+        "last_sync": "2026-12-18 15:54:40",
         "drives": {
             "宅仓库": true,
             "夸克": true,
-            "移动": true
+            "移动": false
         }
     },
     "xiaotang-daozai": {
