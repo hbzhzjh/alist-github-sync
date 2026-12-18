@@ -406,7 +406,7 @@
             "include_prerelease": false,
             "last_sync_version": "0.123.1",
             "last_sync_time": "2026-12-17 15:36:46",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "KikoPlay",
@@ -490,7 +490,7 @@
             "include_prerelease": false,
             "last_sync_version": "v1.6.3",
             "last_sync_time": "2026-12-17 15:36:14",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "aura-tab",
@@ -870,7 +870,7 @@
             "include_prerelease": false,
             "last_sync_version": "v2.1.0",
             "last_sync_time": "2026-12-17 15:15:17",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "YunX",
@@ -1110,5 +1110,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-18 15:54:40"
+    "last_run_time": "2026-12-18 15:54:52"
 }
