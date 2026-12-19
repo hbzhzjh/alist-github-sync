@@ -404,9 +404,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "0.123.1",
-            "last_sync_time": "2026-12-17 15:36:46",
-            "status": "success (最新)"
+            "last_sync_version": "0.126.0",
+            "last_sync_time": "2026-12-19 14:14:33",
+            "status": "success"
         },
         {
             "name": "KikoPlay",
@@ -1110,5 +1110,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-19 14:13:51"
+    "last_run_time": "2026-12-19 14:14:33"
 }
