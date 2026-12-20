@@ -404,8 +404,8 @@
         }
     },
     "misterdownloadmanager": {
-        "version": "v0.6.0",
-        "last_sync": "2026-12-15 18:36:56",
+        "version": "v0.6.1",
+        "last_sync": "2026-12-20 17:38:12",
         "drives": {
             "宅仓库": true,
             "夸克": true,
