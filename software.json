@@ -761,9 +761,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v0.3.7",
-            "last_sync_time": "2026-12-06 18:34:14",
-            "status": "success (最新)"
+            "last_sync_version": "v0.3.8",
+            "last_sync_time": "2026-12-20 18:19:09",
+            "status": "success"
         },
         {
             "name": "Ghost-Downloader-3",
@@ -1110,5 +1110,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-20 18:17:42"
+    "last_run_time": "2026-12-20 18:19:09"
 }
