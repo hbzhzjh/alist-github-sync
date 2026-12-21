@@ -488,9 +488,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v1.6.3",
-            "last_sync_time": "2026-12-17 15:36:14",
-            "status": "success (最新)"
+            "last_sync_version": "v1.6.4",
+            "last_sync_time": "2026-12-21 20:05:04",
+            "status": "success"
         },
         {
             "name": "aura-tab",
@@ -1110,5 +1110,5 @@
             "status": "success"
         }
     ],
-    "last_run_time": "2026-12-21 19:52:39"
+    "last_run_time": "2026-12-21 20:05:04"
 }
