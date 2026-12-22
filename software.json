@@ -257,9 +257,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v1.8.7",
-            "last_sync_time": "2026-12-07 22:59:10",
-            "status": "success (最新)"
+            "last_sync_version": "v1.8.8",
+            "last_sync_time": "2026-12-22 15:37:36",
+            "status": "success"
         },
         {
             "name": "BilibiliSponsorBlock",
@@ -364,7 +364,7 @@
             "include_prerelease": false,
             "last_sync_version": "v3.2.3",
             "last_sync_time": "2026-12-21 22:22:57",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "Zangetsu",
@@ -1110,5 +1110,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-22 15:35:18"
+    "last_run_time": "2026-12-22 15:37:36"
 }
