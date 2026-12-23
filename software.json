@@ -404,8 +404,8 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "0.127.3",
-            "last_sync_time": "2026-12-22 15:35:18",
+            "last_sync_version": "0.128.0",
+            "last_sync_time": "2026-12-23 16:01:10",
             "status": "success"
         },
         {
@@ -1110,5 +1110,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-23 16:00:42"
+    "last_run_time": "2026-12-23 16:01:10"
 }
