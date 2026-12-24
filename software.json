@@ -868,9 +868,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v2.2.0",
-            "last_sync_time": "2026-12-20 18:17:42",
-            "status": "error: 未能获取 Release"
+            "last_sync_version": "v2.3.3",
+            "last_sync_time": "2026-12-24 15:54:26",
+            "status": "success"
         },
         {
             "name": "YunX",
@@ -998,7 +998,7 @@
             "include_prerelease": false,
             "last_sync_version": "v0.6.80",
             "last_sync_time": "2026-12-23 15:46:13",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "so-novel",
@@ -1110,5 +1110,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-23 16:14:46"
+    "last_run_time": "2026-12-24 15:54:26"
 }
