@@ -341,9 +341,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v0.7.6",
-            "last_sync_time": "2026-10-01 12:29:59",
-            "status": "success (最新)"
+            "last_sync_version": "v0.7.9",
+            "last_sync_time": "2026-12-25 18:31:01",
+            "status": "success"
         },
         {
             "name": "AnymeX",
@@ -1126,5 +1126,5 @@
             "status": "success"
         }
     ],
-    "last_run_time": "2026-12-25 18:19:44"
+    "last_run_time": "2026-12-25 18:31:01"
 }
