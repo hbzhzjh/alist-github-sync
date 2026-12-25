@@ -315,8 +315,8 @@
         }
     },
     "Ghost-Downloader-3": {
-        "version": "v4.7.0",
-        "last_sync": "2026-12-21 19:45:07",
+        "version": "v4.7.1",
+        "last_sync": "2026-12-25 18:18:35",
         "drives": {
             "宅仓库": true,
             "夸克": true,
