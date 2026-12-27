@@ -377,10 +377,10 @@
         }
     },
     "AnimeFlow": {
-        "version": "v2.8.1",
-        "last_sync": "2026-12-18 15:54:40",
+        "version": "v2.8.2",
+        "last_sync": "2026-12-27 16:35:38",
         "drives": {
-            "宅仓库": true,
+            "宅仓库": false,
             "夸克": true,
             "移动": true
         }
