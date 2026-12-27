@@ -315,10 +315,10 @@
         }
     },
     "Ghost-Downloader-3": {
-        "version": "v4.7.1",
-        "last_sync": "2026-12-25 18:18:35",
+        "version": "v4.7.3",
+        "last_sync": "2026-12-27 17:58:31",
         "drives": {
-            "宅仓库": true,
+            "宅仓库": false,
             "夸克": true,
             "移动": true
         }
