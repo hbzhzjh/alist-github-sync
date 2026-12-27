@@ -368,10 +368,10 @@
         }
     },
     "gezi-quark-downloader": {
-        "version": "v2.4.5",
-        "last_sync": "2026-12-06 16:55:49",
+        "version": "v2.5.0",
+        "last_sync": "2026-12-27 15:04:03",
         "drives": {
-            "宅仓库": true,
+            "宅仓库": false,
             "夸克": true,
             "移动": true
         }
