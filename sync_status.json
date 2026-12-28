@@ -306,8 +306,8 @@
         }
     },
     "leancast": {
-        "version": "v0.3.9",
-        "last_sync": "2026-12-25 18:19:44",
+        "version": "v0.3.10",
+        "last_sync": "2026-12-28 18:46:15",
         "drives": {
             "宅仓库": true,
             "夸克": true,
@@ -318,7 +318,7 @@
         "version": "v4.7.3",
         "last_sync": "2026-12-27 17:58:31",
         "drives": {
-            "宅仓库": false,
+            "宅仓库": true,
             "夸克": true,
             "移动": true
         }
@@ -371,7 +371,7 @@
         "version": "v2.5.0",
         "last_sync": "2026-12-27 15:04:03",
         "drives": {
-            "宅仓库": false,
+            "宅仓库": true,
             "夸克": true,
             "移动": true
         }
@@ -380,7 +380,7 @@
         "version": "v2.8.2",
         "last_sync": "2026-12-27 16:35:38",
         "drives": {
-            "宅仓库": false,
+            "宅仓库": true,
             "夸克": true,
             "移动": true
         }

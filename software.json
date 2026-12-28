@@ -784,9 +784,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v0.3.9",
-            "last_sync_time": "2026-12-25 18:19:44",
-            "status": "success (最新)"
+            "last_sync_version": "v0.3.10",
+            "last_sync_time": "2026-12-28 18:46:15",
+            "status": "success"
         },
         {
             "name": "Ghost-Downloader-3",
@@ -807,7 +807,7 @@
             "include_prerelease": false,
             "last_sync_version": "v4.7.3",
             "last_sync_time": "2026-12-27 17:58:31",
-            "status": "success",
+            "status": "success (最新)",
             "shares": {
                 "宅仓库": {
                     "url": "https://pan.baidu.com/s/1ZyWGq7DiPYj9Cs8w8y1zDQ",
@@ -995,7 +995,7 @@
             "include_prerelease": false,
             "last_sync_version": "v2.8.2",
             "last_sync_time": "2026-12-27 16:35:38",
-            "status": "success",
+            "status": "success (最新)",
             "shares": {
                 "宅仓库": {
                     "url": "https://pan.baidu.com/s/1Z2NFn67-eNO-28b5eq4efw",
@@ -1039,7 +1039,7 @@
             "include_prerelease": false,
             "last_sync_version": "v2.5.0",
             "last_sync_time": "2026-12-27 15:04:03",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "xiaotang-daozai",
@@ -1172,5 +1172,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-28 18:45:00"
+    "last_run_time": "2026-12-28 18:46:15"
 }
