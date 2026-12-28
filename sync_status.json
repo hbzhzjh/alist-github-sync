@@ -165,14 +165,14 @@
         "version": "v2.3.9",
         "last_sync": "2026-12-27 19:22:12",
         "drives": {
-            "宅仓库": false,
+            "宅仓库": true,
             "夸克": true,
             "移动": true
         }
     },
     "AnymeX": {
-        "version": "v3.2.3",
-        "last_sync": "2026-12-21 22:22:57",
+        "version": "v3.2.4",
+        "last_sync": "2026-12-28 22:04:32",
         "drives": {
             "宅仓库": true,
             "夸克": true,
