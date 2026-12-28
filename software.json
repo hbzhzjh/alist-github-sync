@@ -742,9 +742,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v2.10.0",
-            "last_sync_time": "2026-12-15 21:13:02",
-            "status": "success (最新)"
+            "last_sync_version": "v2.10.2",
+            "last_sync_time": "2026-12-28 19:41:36",
+            "status": "success"
         },
         {
             "name": "Game-Cheats-Manager",
@@ -1172,5 +1172,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-28 18:46:15"
+    "last_run_time": "2026-12-28 19:41:36"
 }
