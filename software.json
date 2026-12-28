@@ -1058,9 +1058,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v0.6.80",
-            "last_sync_time": "2026-12-23 15:46:13",
-            "status": "success (最新)"
+            "last_sync_version": "v0.6.81",
+            "last_sync_time": "2026-12-28 18:45:00",
+            "status": "success"
         },
         {
             "name": "so-novel",
@@ -1172,5 +1172,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-27 19:22:12"
+    "last_run_time": "2026-12-28 18:45:00"
 }
