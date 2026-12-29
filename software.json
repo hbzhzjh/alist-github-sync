@@ -658,9 +658,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v6.4.1",
-            "last_sync_time": "2026-11-19 02:17:51",
-            "status": "success (最新)"
+            "last_sync_version": "v6.5.0",
+            "last_sync_time": "2026-12-29 19:24:27",
+            "status": "success"
         },
         {
             "name": "DiPlay",
@@ -702,7 +702,7 @@
             "include_prerelease": false,
             "last_sync_version": "v2.9.3",
             "last_sync_time": "2026-12-28 21:11:19",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "DLSS-NR-on-AMD",
@@ -744,7 +744,7 @@
             "include_prerelease": false,
             "last_sync_version": "v2.10.2",
             "last_sync_time": "2026-12-28 19:41:36",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "Game-Cheats-Manager",
@@ -786,7 +786,7 @@
             "include_prerelease": false,
             "last_sync_version": "v0.3.10",
             "last_sync_time": "2026-12-28 18:46:15",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "Ghost-Downloader-3",
@@ -1060,7 +1060,7 @@
             "include_prerelease": false,
             "last_sync_version": "v0.6.81",
             "last_sync_time": "2026-12-28 18:45:00",
-            "status": "success"
+            "status": "success (最新)"
         },
         {
             "name": "so-novel",
@@ -1172,5 +1172,5 @@
             "status": "success"
         }
     ],
-    "last_run_time": "2026-12-29 17:07:19"
+    "last_run_time": "2026-12-29 19:24:27"
 }
