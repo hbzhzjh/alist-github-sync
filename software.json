@@ -490,9 +490,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v1.1.0",
-            "last_sync_time": "2026-11-26 19:24:31",
-            "status": "success (最新)"
+            "last_sync_version": "v2.1.1",
+            "last_sync_time": "2026-12-29 19:41:25",
+            "status": "success"
         },
         {
             "name": "DeskBox",
@@ -1172,5 +1172,5 @@
             "status": "success"
         }
     ],
-    "last_run_time": "2026-12-29 19:24:27"
+    "last_run_time": "2026-12-29 19:41:25"
 }
