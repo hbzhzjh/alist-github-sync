@@ -413,11 +413,11 @@
         }
     },
     "OpenUU": {
-        "version": "v0.13.0",
-        "last_sync": "2026-12-25 17:02:59",
+        "version": "v0.13.1",
+        "last_sync": "2026-12-29 17:07:19",
         "drives": {
             "宅仓库": true,
-            "夸克": true,
+            "夸克": false,
             "移动": true
         }
     }
