@@ -658,8 +658,8 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v6.5.0",
-            "last_sync_time": "2026-12-29 19:24:27",
+            "last_sync_version": "v6.5.1",
+            "last_sync_time": "2026-12-30 19:19:41",
             "status": "success"
         },
         {
@@ -1172,5 +1172,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-30 16:09:28"
+    "last_run_time": "2026-12-30 19:19:41"
 }
