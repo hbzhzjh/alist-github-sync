@@ -386,11 +386,11 @@
         }
     },
     "xiaotang-daozai": {
-        "version": "v0.6.82",
-        "last_sync": "2026-12-30 16:09:28",
+        "version": "v0.6.83",
+        "last_sync": "2027-01-01 16:36:58",
         "drives": {
             "宅仓库": true,
-            "夸克": true,
+            "夸克": false,
             "移动": true
         }
     },

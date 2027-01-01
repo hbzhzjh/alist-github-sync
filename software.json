@@ -1081,9 +1081,9 @@
             "effective_disguise_mode": "none",
             "check_interval_hours": 0,
             "include_prerelease": false,
-            "last_sync_version": "v0.6.82",
-            "last_sync_time": "2026-12-30 16:09:28",
-            "status": "success (最新)",
+            "last_sync_version": "v0.6.83",
+            "last_sync_time": "2027-01-01 16:36:58",
+            "status": "success",
             "shares": {
                 "宅仓库": {
                     "url": "https://pan.baidu.com/s/1jAW3ITU-hs9xH-AmzOMryQ",
@@ -1218,5 +1218,5 @@
             "status": "success (最新)"
         }
     ],
-    "last_run_time": "2026-12-31 15:57:14"
+    "last_run_time": "2027-01-01 16:36:58"
 }
